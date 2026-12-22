@@ -201,4 +201,12 @@ List<Flutterdevelopers> dataList = [
    githublink: 'https://github.com/ketanvishwakarma',
    userimagename: 'kvimage',
  ),
+ Flutterdevelopers(
+  name: 'Levi Ouattara',
+  title: 'Student and Flutter Developer',
+  twitterlink: 'https://x.com/ouattara92565',
+  instalink: 'https://www.instagram.com/ouattarajaponais/',
+  githublink: 'https://github.com/Levi20269',
+  userimagename: 'Levi',
+ )
 ];
